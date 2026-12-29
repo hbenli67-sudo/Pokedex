@@ -1,0 +1,22 @@
+.header {
+    width: 100%;
+    background-color: #ffff;
+    border-bottom: solid 1px;
+    border-bottom-color: #FFCB06;
+}
+
+.header_inner {
+    max-width: 1440px;
+    max-height: 127px;
+    margin: 0 auto;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.header img{
+height: 32px;
+width: auto;
+
+}
