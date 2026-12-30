@@ -18,7 +18,7 @@
     <script src="./scripts/standart.js"></script>
 </head>
 
-<body>
+<body onload="loadPokemonList()">
 
     <header class="header">
         <div class="header_inner">
@@ -33,6 +33,7 @@
         <div class="pokemon-container">
             <ul id="pokemon-list"></ul>
         </div>
+        <button onclick="loadPokemonList()" class="load-more-button" id="load-more" data-id="load-more-button" aria-label="Load more Pokemon">Load More</button>
     </main>
 
 
