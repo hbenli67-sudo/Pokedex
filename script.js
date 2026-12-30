@@ -1,10 +1,11 @@
 let allPokemon = [];
 
 function renderPokemon() {
-    for (let i = 0; i < allPokemon.length; i++) { 
+    let content = document.getElementById("pokemon-list");
+    content.innerHTML = "";
+    for (let i = 0; i < allPokemon.length; i++) {
         const element = allPokemon[i];
-        console.log(element.name);
-        console.log(element.sprites.front_default);  
+        content.innerHTML += getPokemonTemplate(element);
     }
 }
 
