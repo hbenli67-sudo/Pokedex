@@ -12,11 +12,15 @@
     padding: 16px 32px;
     display: flex;
     justify-content: space-between;
-   
 }
 
-.header img{
-height: 32px;
-width: auto;
+.header img {
+    height: 32px;
+    width: auto;
+}
 
+.pokemon-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 16px;
 }
