@@ -1,5 +1,9 @@
+let limit = 20;
+let offset = 0;
+
 async function loadPokemonList() {
-    let response = await fetch("https://pokeapi.co/api/v2/pokemon");
+    let response = await fetch(
+        `https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`);
     let pokemon = await response.json();
 
     for (let i = 0; i < pokemon.results.length; i++) {
@@ -7,8 +11,8 @@ async function loadPokemonList() {
         let details = await getPokemonDetails(pokemonUrl);
         allPokemon.push(details);
     }
-
-    renderPokemon(); 
+    offset += limit;
+    renderPokemon();
 }
 async function getPokemonDetails(url) {
     let response = await fetch(url);

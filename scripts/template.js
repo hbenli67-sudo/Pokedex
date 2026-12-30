@@ -6,10 +6,8 @@ function getPokemonTemplate(pokemon) {
             class="pokemon-card ${pokemon.types[0].type.name}" data-id="card">
             <span class="pokemon_id">#${pokemon.id}</span>
             <span class="pokemon_name">${pokemon.name}</span>
-            <span class="img_typ">
-    <span class="pokemon-types">${getPokemonTypes(pokemon)}</span>
-    <img data-id="card-image" src="${pokemonPic}" alt="${pokemon.name}">
-</span>
+            <span class="img_typ"> <span class="pokemon-types">${getPokemonTypes(pokemon)}</span>
+    <img data-id="card-image" data-pokemon-number="${pokemon.id}" src="${pokemonPic}" alt="${pokemon.name}"></span>
             </button>
         </li>
     `;
@@ -23,7 +21,6 @@ function renderPokemon() {
         const element = allPokemon[i];
 
         getPokemonTypes(element);
-
         content.innerHTML += getPokemonTemplate(element);
     }
 }
