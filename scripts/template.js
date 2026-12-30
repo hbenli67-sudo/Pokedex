@@ -12,5 +12,15 @@ function getPokemonTemplate(pokemon) {
     `;
 }
 
+function renderPokemon() {
+    let content = document.getElementById("pokemon-list");
+    content.innerHTML = "";
 
+    for (let i = 0; i < allPokemon.length; i++) {
+        const element = allPokemon[i];
 
+        getPokemonTypes(element); 
+
+        content.innerHTML += getPokemonTemplate(element);
+    }
+}

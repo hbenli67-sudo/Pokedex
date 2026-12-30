@@ -16,3 +16,4 @@ async function getPokemonDetails(url) {
     return details;
 }
 loadPokemonList();
+
