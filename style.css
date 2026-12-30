@@ -1,26 +1,30 @@
 .header {
     width: 100%;
-    background-color: #ffff;
-    border-bottom: solid 1px;
-    border-bottom-color: #FFCB06;
+    background-color: #182c49;
+    border-bottom: 3px solid #ffcb05;
 }
 
 .header_inner {
     max-width: 1440px;
-    max-height: 127px;
+    height: 127px;
     margin: 0 auto;
     padding: 16px 32px;
     display: flex;
-    justify-content: space-between;
+    align-items: center;
 }
 
 .header img {
-    height: 32px;
+    height: 56px;
     width: auto;
+    display: flex;
 }
 
 .pokemon-container {
     max-width: 1440px;
     margin: 0 auto;
     padding: 16px;
+}
+
+.pokemon-container{
+    background-color: #f1f4f8;
 }

@@ -8,10 +8,55 @@
 }
 
 .pokemon-card {
-    width: 220px;
-    height: 250px;
+    width: 180px;
+    height: 220px;
     border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
-.pokemon_name{
-text-transform: capitalize;
+.pokemon-card img{
+height: 56px;
+width: auto;
+}
+.pokemon_name {
+    text-transform: capitalize;
+}
+
+.pokemon-types span {
+    padding: 4px 12px;
+    border-radius: 20px;
+    background-color: #ffffff60;
+    text-transform: capitalize;
+    margin-right: 8px;
+}
+
+.grass {
+    background-color: #78c850;
+}
+
+.fire {
+    background-color: #f08030;
+}
+
+.water {
+    background-color: #6890f0;
+}
+.pokemon-card.bug {
+    background-color: #a8b820;
+}
+
+.pokemon-card.poison {
+    background-color: #a040a0;
+}
+
+.pokemon-card.normal {
+    background-color: #a8a878;
+}
+
+.pokemon-card.flying {
+    background-color: #a890f0;
 }
