@@ -12,3 +12,6 @@
     height: 250px;
     border-radius: 16px;
 }
+.pokemon_name{
+text-transform: capitalize;
+}
