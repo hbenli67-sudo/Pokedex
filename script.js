@@ -9,13 +9,22 @@ async function loadPokemonList() {
         let details = await getPokemonDetails(pokemonUrl);
         allPokemon.push(details);
     }
-    console.log("Ale Pokemone:", allPokemon);
+
+    renderPokemon(); 
 }
 
 async function getPokemonDetails(url) {
     let response = await fetch(url);
     let details = await response.json();
     return details;
+}
+
+function renderPokemon() {
+    for (let i = 0; i < allPokemon.length; i++) { 
+        const element = allPokemon[i];
+        console.log(element.name);
+        console.log(element.sprites.front_default);  
+    }
 }
 
 loadPokemonList();
