@@ -4,10 +4,12 @@ function getPokemonTemplate(pokemon) {
         <li> 
             <button aria-label="Show details for ${pokemon.name}" 
             class="pokemon-card ${pokemon.types[0].type.name}" data-id="card">
+            <span class="pokemon_id">#${pokemon.id}</span>
             <span class="pokemon_name">${pokemon.name}</span>
-            <span>#${pokemon.id}</span>
-            <img data-id="card-image" src="${pokemonPic}" alt="${pokemon.name}">
-            <span class="pokemon-types">${getPokemonTypes(pokemon)}</span>
+            <span class="img_typ">
+    <span class="pokemon-types">${getPokemonTypes(pokemon)}</span>
+    <img data-id="card-image" src="${pokemonPic}" alt="${pokemon.name}">
+</span>
             </button>
         </li>
     `;
@@ -27,12 +29,12 @@ function renderPokemon() {
 }
 
 function getPokemonTypes(pokemon) {
-let typesHtml = "";
+    let typesHtml = "";
 
     for (let i = 0; i < pokemon.types.length; i++) {
         const element = pokemon.types[i];
 
-     typesHtml += `<span>${element.type.name}</span>`;
+        typesHtml += `<span>${element.type.name}</span>`;
     }
     return typesHtml;
 }

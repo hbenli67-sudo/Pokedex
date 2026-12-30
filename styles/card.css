@@ -8,22 +8,44 @@
 }
 
 .pokemon-card {
-    width: 180px;
-    height: 220px;
+    width: 160px;
+    height: 140px;
     border-radius: 16px;
     padding: 16px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
+    align-items: last baseline;
     gap: 10px;
 }
-.pokemon-card img{
-height: 56px;
-width: auto;
+
+.pokemon-card img {
+    height: 72px;
+    width: auto;
+    object-fit: contain;
 }
+
 .pokemon_name {
     text-transform: capitalize;
+    align-self: flex-start;
+    padding-top: 4px;
+    margin-left: 8px;
+}
+
+.img_typ {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 4px;
+}
+
+.pokemon-types {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding-top: 4px;
 }
 
 .pokemon-types span {
@@ -32,6 +54,10 @@ width: auto;
     background-color: #ffffff60;
     text-transform: capitalize;
     margin-right: 8px;
+}
+
+.pokemon_id {
+    align-self: flex-end;
 }
 
 .grass {
@@ -45,6 +71,7 @@ width: auto;
 .water {
     background-color: #6890f0;
 }
+
 .pokemon-card.bug {
     background-color: #a8b820;
 }
