@@ -9,3 +9,10 @@ function renderPokemon() {
     }
 }
 
+function openPokemonDialog() {
+    document.getElementById("pokemon-dialog").showModal();
+}
+
+function closePokemonDialog() {
+    document.getElementById("pokemon-dialog").close();
+}
