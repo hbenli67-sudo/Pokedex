@@ -1,8 +1,9 @@
 function getPokemonTemplate(pokemon) {
     let pokemonPic = pokemon.sprites.front_default;
+
     return `
         <li> 
-            <button aria-label="Show details for ${pokemon.name}" 
+            <button onclick="openPokemonDialog(${pokemon.id})" aria-label="Show details for ${pokemon.name}" 
             class="pokemon-card ${pokemon.types[0].type.name}" data-id="card">
             <span class="pokemon_id">#${pokemon.id}</span>
             <span class="pokemon_name">${pokemon.name}</span>

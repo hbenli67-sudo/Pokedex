@@ -42,8 +42,9 @@
 
         <button onclick="openPokemonDialog()">Open Dialog</button>
         <dialog id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
+            <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
             <div data-id="overlay-pokemon-name"></div>
-            <h2>Details</h2>
+            <h2 id="dialog-pokemon-name">Details</h2>
             <button onclick="closePokemonDialog()" data-id="close-dialog-button" aria-label="CLose dialog">Close</button>
         </dialog>
 
