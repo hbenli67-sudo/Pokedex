@@ -35,13 +35,22 @@
         </div>
 
         <div class="btn">
-        <p id="loading" hidden>Loading Pokèmon...</p>
-        <button onclick="loadPokemonList()" class="load-more-button" id="load-more" data-id="load-more-button" aria-label="Load more Pokemon">Load More</button>
+            <p id="loading" hidden>Loading Pokèmon...</p>
+            <button onclick="loadPokemonList()" class="load-more-button" id="load-more" data-id="load-more-button"
+                aria-label="Load more Pokemon">Load More</button>
         </div>
+
+        <button onclick="openPokemonDialog()">Open Dialog</button>
+        <dialog id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
+            <div data-id="overlay-pokemon-name"></div>
+            <h2>Details</h2>
+            <button onclick="closePokemonDialog()" data-id="close-dialog-button" aria-label="CLose dialog">Close</button>
+        </dialog>
+
     </main>
 
     <footer>
-<img src="./assets/icon/logo_hb.png">
+        <img src="./assets/icon/logo_hb.png">
 
     </footer>
 
