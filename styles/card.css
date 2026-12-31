@@ -93,6 +93,30 @@
     background-color: #a890f0;
 }
 
+.pokemon-card.electric {
+    background-color: #ffcb05;
+}
+.pokemon-card.ground {
+    background-color: #87421c;
+}
+.pokemon-card.fairy {
+    background-color: #E5EEC5;
+}
+.pokemon-card.fighting{
+    background-color: #d3b299;
+}
+.pokemon-card.psychic{
+    background-color: #817a9a;
+}
+.pokemon-card.rock{
+    background-color: #4D3833;
+}
+.pokemon-card.ghost{
+    background-color: #CDDEEC;
+}
+.pokemon-card.ice{
+    background-color: #D6FFFA;
+}
 [data-pokemon-number="3"],
 [data-pokemon-number="6"] {
     transform: scale(0.8);

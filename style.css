@@ -44,3 +44,27 @@
     background-color: rgb(212, 171, 7);
     transform: scale(1.1);
 }
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+footer {
+    height: 124px;
+    width: 100%;
+    background-color: #182c49;
+    border-bottom: 3px solid #ffcb05;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer img{
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
