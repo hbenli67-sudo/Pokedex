@@ -25,6 +25,22 @@
     padding: 16px;
 }
 
-.pokemon-container{
-    background-color: #f1f4f8;
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 16px;
+    margin: 0px;
+}
+
+.load-more-button {
+    border-radius: 30px;
+    border-color: #ffcb05;
+    background-color: #ffcb05;
+}
+
+.load-more-button:hover {
+    border-color: rgb(212, 171, 7);
+    background-color: rgb(212, 171, 7);
+    transform: scale(1.1);
 }

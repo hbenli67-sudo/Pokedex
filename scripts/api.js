@@ -20,4 +20,3 @@ async function getPokemonDetails(url) {
     let details = await response.json();
     return details;
 }
-loadPokemonList();
