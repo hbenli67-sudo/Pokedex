@@ -40,11 +40,14 @@
                 aria-label="Load more Pokemon">Load More</button>
         </div>
 
-        <button onclick="openPokemonDialog()">Open Dialog</button>
+        
         <dialog id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
             <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
             <div data-id="overlay-pokemon-name"></div>
             <h2 id="dialog-pokemon-name">Details</h2>
+            <div data-id="dialog-pokemon-stats"></div>
+            <button onclick="previousPokemon()" data-id="prev-button" aria-label="Previous Button">Previous</button>
+            <button onclick="nextPokemon()" data-id="next-button" aria-label="Next Button">Next</button>
             <button onclick="closePokemonDialog()" data-id="close-dialog-button" aria-label="CLose dialog">Close</button>
         </dialog>
 

@@ -9,20 +9,53 @@ function renderPokemon() {
     }
 }
 
+
+let currentPokemonIndex = 0;
+
 function openPokemonDialog(pokemonId) {
-    console.log(pokemonId);
-    document.getElementById("pokemon-dialog").showModal();
     for (let i = 0; i < allPokemon.length; i++) {
-        const element = allPokemon[i];
-   
-    if (allPokemon[i].id === pokemonId) {
-        document.getElementById("dialog-pokemon-name").innerHTML = element.name;
-        document.getElementById("dialog-pokemon-image").src = element.sprites.front_default;
-        document.getElementById("dialog-pokemon-image").alt = element.name;
-     }    
+        if (allPokemon[i].id === pokemonId) {
+            currentPokemonIndex = i;
+            showPokemon();
+            document.getElementById("pokemon-dialog").showModal();
+            break;
+        }
     }
+
 }
 
 function closePokemonDialog() {
     document.getElementById("pokemon-dialog").close();
+}
+
+function showPokemon() {
+    let pokemon = allPokemon[currentPokemonIndex];
+    document.getElementById("dialog-pokemon-name").innerHTML = pokemon.name;
+    document.getElementById("dialog-pokemon-image").src = pokemon.sprites.front_default;
+    document.getElementById("dialog-pokemon-image").alt = pokemon.name;
+    document.querySelector('[data-id="dialog-pokemon-stats"]').innerHTML = getPokemonStats(pokemon);
+
+    updatePokemonButtons();
+}
+
+function nextPokemon() {
+    if (currentPokemonIndex < allPokemon.length - 1) {
+        currentPokemonIndex++;
+        showPokemon();
+    }
+}
+
+function previousPokemon() {
+    if (currentPokemonIndex > 0) {
+        currentPokemonIndex--;
+        showPokemon();
+    }
+}
+
+function updatePokemonButtons() {
+    const previousButton = document.querySelector('[data-id="prev-button"]');
+    const nextButton = document.querySelector('[data-id="next-button"]');
+
+    previousButton.disabled = currentPokemonIndex === 0;
+    nextButton.disabled = currentPokemonIndex === allPokemon.length - 1;
 }

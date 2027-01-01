@@ -36,3 +36,15 @@ function getPokemonTypes(pokemon) {
     }
     return typesHtml;
 }
+
+function getPokemonStats(pokemon) {
+    let typesStatsHtml = "";
+
+    for (let id = 0; id < pokemon.stats.length; id++) {
+        const element = pokemon.stats[id];
+
+        typesStatsHtml += `<span>${element.stat.name}: ${element.base_stat}</span>`;
+        console.log(element);
+    }
+    return typesStatsHtml;
+}
