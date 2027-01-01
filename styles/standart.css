@@ -18,3 +18,7 @@ img {
     max-width: 100%;
     display: block;
 }
+
+html.no_scroll {
+    overflow: hidden;
+}

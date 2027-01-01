@@ -41,7 +41,7 @@
         </div>
 
         
-        <dialog id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
+        <dialog onclick="handleDialogClick(event)" onclose="unlockPageScroll()" id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
             <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
             <div data-id="overlay-pokemon-name"></div>
             <h2 id="dialog-pokemon-name">Details</h2>

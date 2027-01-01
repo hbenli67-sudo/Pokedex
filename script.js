@@ -9,7 +9,6 @@ function renderPokemon() {
     }
 }
 
-
 let currentPokemonIndex = 0;
 
 function openPokemonDialog(pokemonId) {
@@ -18,6 +17,7 @@ function openPokemonDialog(pokemonId) {
             currentPokemonIndex = i;
             showPokemon();
             document.getElementById("pokemon-dialog").showModal();
+            document.documentElement.classList.add("no_scroll");
             break;
         }
     }
@@ -58,4 +58,16 @@ function updatePokemonButtons() {
 
     previousButton.disabled = currentPokemonIndex === 0;
     nextButton.disabled = currentPokemonIndex === allPokemon.length - 1;
+}
+
+function handleDialogClick(event) {
+    let dialog = document.getElementById("pokemon-dialog");
+
+    if (event.target === dialog) {
+        closePokemonDialog();
+    }
+}
+
+function unlockPageScroll() {
+document.documentElement.classList.remove("no_scroll");
 }
