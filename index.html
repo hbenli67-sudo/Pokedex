@@ -40,15 +40,29 @@
                 aria-label="Load more Pokemon">Load More</button>
         </div>
 
-        
-        <dialog onclick="handleDialogClick(event)" onclose="unlockPageScroll()" id="pokemon-dialog" data-id="dialog" aria-label="Pokemon details">
-            <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
-            <div data-id="overlay-pokemon-name"></div>
-            <h2 id="dialog-pokemon-name">Details</h2>
-            <div data-id="dialog-pokemon-stats"></div>
-            <button onclick="previousPokemon()" data-id="prev-button" aria-label="Previous Button">Previous</button>
-            <button onclick="nextPokemon()" data-id="next-button" aria-label="Next Button">Next</button>
-            <button onclick="closePokemonDialog()" data-id="close-dialog-button" aria-label="CLose dialog">Close</button>
+
+        <dialog onclick="handleDialogClick(event)" onclose="unlockPageScroll()" id="pokemon-dialog" data-id="dialog"
+            aria-label="Pokemon details">
+
+            <div data-id="overlay-pokemon-name">
+
+                <div class="Pokemon-id-name">
+                    <h2 id="dialog-pokemon-name">Details</h2>
+                    <span id="dialog-pokemon-number"></span>
+                </div>
+                <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
+                <div data-id="dialog-pokemon-stats"></div>
+                
+
+
+                <button onclick="previousPokemon()" data-id="prev-button"
+                    aria-label="Previous Pokemon"><img src="./assets/icon/Previous.svg" alt="Previous"></button>
+                <button onclick="closePokemonDialog()" data-id="close-dialog-button"
+                    aria-label="Close dialog">X</button>
+                <button onclick="nextPokemon()" data-id="next-button" aria-label="Next Pokemon"><img src="./assets/icon/Next.svg" alt="Next"></button>
+
+            </div>
+
         </dialog>
 
     </main>

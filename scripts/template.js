@@ -20,7 +20,6 @@ function renderPokemon() {
 
     for (let i = 0; i < allPokemon.length; i++) {
         const element = allPokemon[i];
-
         getPokemonTypes(element);
         content.innerHTML += getPokemonTemplate(element);
     }

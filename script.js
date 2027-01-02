@@ -30,6 +30,10 @@ function closePokemonDialog() {
 
 function showPokemon() {
     let pokemon = allPokemon[currentPokemonIndex];
+    let dialogContent = document.querySelector('[data-id="overlay-pokemon-name"]');
+
+    dialogContent.className = `dialog-content ${pokemon.types[0].type.name}`;
+    document.getElementById("dialog-pokemon-number").innerHTML = `#${pokemon.id}`;
     document.getElementById("dialog-pokemon-name").innerHTML = pokemon.name;
     document.getElementById("dialog-pokemon-image").src = pokemon.sprites.front_default;
     document.getElementById("dialog-pokemon-image").alt = pokemon.name;
@@ -69,5 +73,5 @@ function handleDialogClick(event) {
 }
 
 function unlockPageScroll() {
-document.documentElement.classList.remove("no_scroll");
+    document.documentElement.classList.remove("no_scroll");
 }
