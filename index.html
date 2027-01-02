@@ -50,17 +50,21 @@
                     <h2 id="dialog-pokemon-name">Details</h2>
                     <span id="dialog-pokemon-number"></span>
                 </div>
-                <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
+                <div class="dialog-image-wrapper">
+                    <img id="dialog-pokemon-image" data-id="dialog-image" alt="">
+                </div>
                 <div data-id="dialog-pokemon-stats"></div>
-                
 
 
-                <button onclick="previousPokemon()" data-id="prev-button"
-                    aria-label="Previous Pokemon"><img src="./assets/icon/Previous.svg" alt="Previous"></button>
-                <button onclick="closePokemonDialog()" data-id="close-dialog-button"
-                    aria-label="Close dialog">X</button>
-                <button onclick="nextPokemon()" data-id="next-button" aria-label="Next Pokemon"><img src="./assets/icon/Next.svg" alt="Next"></button>
+                <div class="dialog-buttons">
+                    <button onclick="previousPokemon()" data-id="prev-button" aria-label="Previous Pokemon"><img
+                            src="./assets/icon/Previous.svg" alt="Previous"></button>
+                    <button onclick="closePokemonDialog()" data-id="close-dialog-button" aria-label="Close dialog"><img
+                            src="./assets/icon/Close.svg" alt="Close"></button>
+                    <button onclick="nextPokemon()" data-id="next-button" aria-label="Next Pokemon"><img
+                            src="./assets/icon/Next.svg" alt="Next"></button>
 
+                </div>
             </div>
 
         </dialog>

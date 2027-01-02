@@ -38,6 +38,7 @@ function showPokemon() {
     document.getElementById("dialog-pokemon-image").src = pokemon.sprites.front_default;
     document.getElementById("dialog-pokemon-image").alt = pokemon.name;
     document.querySelector('[data-id="dialog-pokemon-stats"]').innerHTML = getPokemonStats(pokemon);
+    document.getElementById("dialog-pokemon-image").src = pokemon.sprites.other["official-artwork"].front_default;
 
     updatePokemonButtons();
 }
